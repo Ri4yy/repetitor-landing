@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="ru" data-type="software">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <meta name="theme-color" content="#ffffff">
+  <title>Мои занятия — своё приложение для репетитора</title>
+  <meta name="description" content="Расписание, ученики, домашние задания и учёт дохода в вашем приложении. Попробуйте три кабинета и узнайте, как получить свою копию на отдельном сервере.">
+  <meta property="og:title" content="Мои занятия — своё приложение для репетитора">
+  <meta property="og:description" content="Попробуйте демо за репетитора, ученика и родителя без регистрации.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/assets/share.jpg">
+  <link rel="icon" href="/favicon.png">
+  <link rel="preload" href="/assets/hand.webp" as="image">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/main.ts"></script>
+</head>
+<body>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="up-right" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M10 8.6v6.8l5.5-3.4z" fill="currentColor" stroke-width="1"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+    <symbol id="tick" viewBox="0 0 24 24"><path d="m5 13 4 4L19 7" stroke-width="2.6"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+    <symbol id="reset" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="signal" viewBox="0 0 64 16">
+      <g fill="currentColor" stroke="none"><rect x="1" y="9" width="3.3" height="5" rx=".8"/><rect x="6" y="7" width="3.3" height="7" rx=".8"/><rect x="11" y="4" width="3.3" height="10" rx=".8"/><rect x="16" y="1" width="3.3" height="13" rx=".8"/><rect x="45" y="4" width="14" height="8" rx="1"/></g>
+      <path d="M24 5q7-6 14 0m-12 3q5-4 10 0m-7 3q2-1.6 4 0M31 13v.1" stroke-width="2.5"/><rect x="43" y="2" width="18" height="12" rx="3" stroke-width="1"/><path d="M63 7v2"/>
+    </symbol>
+  </svg>
+  <a class="skip" href="#demo">Перейти к демо</a>
+  <header id="top">
+    <div class="wrap bar">
+      <a class="brand" href="#top"><span class="mark"><img src="/mascot/owl-wave.webp" alt=""></span>Мои занятия</a>
+      <nav id="menu" aria-label="Основное меню">
+        <a href="#features">Возможности</a><a href="#demo">Демо</a><a href="#install">Установка</a><a href="#own">Своя копия</a><a href="#faq">Вопросы</a>
+      </nav>
+      <a class="btn dark" href="https://repetitor.vixio.online/" target="_blank" rel="noopener">Открыть приложение <svg><use href="#up-right"/></svg></a>
+      <button class="menu-toggle" aria-label="Меню" aria-controls="menu" aria-expanded="false"><i></i><i></i></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" data-enter>
+      <div class="wash"></div>
+      <div class="wrap hero-copy">
+        <h1><span>Своё приложение</span><br><span class="blue">для репетитора<svg class="rays" viewBox="0 0 68 64" aria-hidden="true"><path d="M9 35Q17 15 19 5M25 42Q43 24 55 18M32 57Q45 53 62 54"/></svg></span></h1>
+        <p>Ведите расписание, проверяйте домашние задания и&nbsp;следите за&nbsp;доходом. У&nbsp;учеников и&nbsp;родителей свои кабинеты.</p>
+        <div class="actions">
+          <a class="btn primary" href="#demo"><svg><use href="#play"/></svg>Попробовать демо</a>
+          <a class="btn light" href="#features">Как это работает <svg><use href="#down"/></svg></a>
+        </div>
+      </div>
+      <div class="stage">
+        <div class="orbits" aria-hidden="true"><i></i><i></i><i></i></div>
+        <svg class="flight" viewBox="0 0 340 187" fill="none" aria-hidden="true">
+          <path class="trail" d="M-5 156C107 156 169 62 135 59C101 55 97 146 207 90Q243 72 259 54"/>
+          <g class="plane"><path d="M253 36 324 7 297 75 279 51z" fill="#fff"/><path d="m279 51 45-44-55 37 2 24Z" fill="#a2c6ff"/><path d="m271 68 15-9"/></g>
+        </svg>
+        <div class="device-layer" data-depth="phone">
+          <a class="hand" href="#demo" aria-label="Открыть интерактивное демо">
+            <img class="photo" src="/assets/hand.webp" width="1024" height="1536" alt="" fetchpriority="high">
+            <div class="status"><b>9:41</b><svg viewBox="0 0 64 16"><use href="#signal"/></svg></div>
+            <img class="cover" src="/assets/screen.webp" width="786" height="1570" fetchpriority="high" alt="Календарь репетитора в приложении «Мои занятия»">
+          </a>
+        </div>
+        <div class="float left" data-depth="left" aria-hidden="true">
+          <div class="glass earnings">
+            <div>Доход за месяц</div><strong>86 400 ₽</strong>
+            <span class="growth"><svg><use href="#up-right"/></svg>18%</span>
+            <svg class="graph" viewBox="0 0 243 64" preserveAspectRatio="none">
+              <defs><linearGradient id="fade" x2="0" y2="100%"><stop stop-color="#418fff" stop-opacity=".42"/><stop offset="1" stop-color="#badfff" stop-opacity=".03"/></linearGradient>
+              <path id="line" d="M1 51C14 52 15 34 31 37S51 59 69 37S89 15 103 20S125 45 147 25S169 9 181 17S200 32 213 19S227 8 241 3"/></defs>
+              <path fill="url(#fade)" d="M1 51C14 52 15 34 31 37S51 59 69 37S89 15 103 20S125 45 147 25S169 9 181 17S200 32 213 19S227 8 241 3V64H1Z"/><use href="#line" stroke="#2478ff" stroke-width="3.1" stroke-linecap="round" fill="none"/>
+            </svg>
+          </div>
+        </div>
+        <div class="float right" data-depth="right" aria-hidden="true">
+          <div class="glass event">
+            <img class="perched" src="/mascot/owl-calendar.webp" alt="" width="560" height="560">
+            <img class="event-icon" src="/assets/calendar.webp" alt="">
+            <div><strong>Новая запись</strong><span>Алиса · Математика</span><time>Сегодня, 15:00</time></div>
+          </div>
+        </div>
+        <div class="float done" data-depth="done" aria-hidden="true"><div class="glass"><span><svg><use href="#tick"/></svg></span>Домашка сдана</div></div>
+        <svg class="spark" viewBox="0 0 60 60" aria-hidden="true"><path d="M30 0Q29 28 1 30Q29 32 30 60Q32 32 59 30Q32 28 30 0" fill="#fff"/></svg>
+        <svg class="spark small" viewBox="0 0 60 60" aria-hidden="true"><path d="M30 0Q29 28 1 30Q29 32 30 60Q32 32 59 30Q32 28 30 0" fill="#fff"/></svg>
+      </div>
+    </section>
+    <section id="features" class="features">
+      <div class="wrap feature-pin">
+        <div class="feature-text">
+          <div class="eyebrow">Возможности</div>
+          <h2>От записи <br>до&nbsp;<em>отчёта</em></h2>
+          <div class="chapters">
+            <article class="active">
+              <h3><button aria-expanded="true" aria-controls="ch1"><small>01</small>Расписание<svg><use href="#arrow"/></svg></button></h3>
+              <div id="ch1"><p>Откройте время на день или сразу на неделю. Ученик выберет занятие онлайн или очно. Если всё занято, он сможет встать в лист ожидания.</p></div>
+            </article>
+            <article>
+              <h3><button aria-expanded="false" aria-controls="ch2"><small>02</small>Уроки и домашка<svg><use href="#arrow"/></svg></button></h3>
+              <div id="ch2"><p>Прикрепляйте материалы из библиотеки к уроку. Ученик отправит решение, а вы отметите освоенные темы и обсудите сложные места в чате.</p></div>
+            </article>
+            <article>
+              <h3><button aria-expanded="false" aria-controls="ch3"><small>03</small>Оплаты и отчёты<svg><use href="#arrow"/></svg></button></h3>
+              <div id="ch3"><p>Проверяйте остаток занятий в абонементе, подтверждайте оплаты и смотрите доход по ученикам. Статистику и отчёты можно выгрузить в Excel.</p></div>
+            </article>
+          </div>
+        </div>
+        <div class="scenes" aria-hidden="true">
+          <div class="scene active">
+            <div class="sample agenda">
+              <div class="sample-head">Расписание <b>Май</b></div>
+              <div class="week"><span>Пн<b>11</b></span><span>Вт<b>12</b></span><span>Ср<b>13</b></span><span>Чт<b>14</b></span><span>Пт<b>15</b></span><span>Сб<b>16</b></span><span>Вс<b>17</b></span></div>
+              <div class="slot"><time>10:00</time><div><b>Алиса Соколова</b>Математика · Онлайн</div></div>
+              <div class="slot"><time>12:00</time><div><b>Свободное окно</b>60 минут</div></div>
+              <div class="slot"><time>15:00</time><div><b>Саша Волков</b>Физика · Очно</div></div>
+            </div>
+            <img src="/assets/calendar.webp" class="prop" loading="lazy" alt="">
+          </div>
+          <div class="scene">
+            <div class="sample chat">
+              <div class="sample-head"><b>АС</b> Алиса Соколова</div>
+              <div class="bubble">Алиса, вот задачи к следующему уроку.<span>Уравнения и корни.pdf</span></div>
+              <div class="bubble">Решила! Проверьте, пожалуйста, третье задание.</div>
+              <div class="bubble">Верно! Оба корня подходят.</div>
+            </div>
+            <img src="/assets/bubbles.webp" class="prop" loading="lazy" alt="">
+          </div>
+          <div class="scene">
+            <div class="sample ledger">
+              <div class="sample-head">Статистика <b>За месяц</b></div>
+              <span>Оплачено</span><strong><span data-total="86400">86 400</span> ₽</strong>
+              <div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="totals">Проведено уроков <b data-total="48">48</b></div>
+              <div class="totals">Ожидает оплаты <b>1 800 ₽</b></div>
+            </div>
+            <img src="/mascot/owl-celebrate.webp" class="prop" loading="lazy" alt="">
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="demo" class="demo">
+      <div class="wrap demo-panel">
+        <div class="demo-copy">
+          <div class="eyebrow">Интерактивное демо</div>
+          <h2>Попробуйте <br><em>сами</em></h2>
+          <p>Выберите роль и нажимайте прямо на экран телефона. Для входа не нужен пароль.</p>
+          <div class="switch" aria-label="Выберите роль" role="group">
+            <button data-role="TUTOR" aria-pressed="true">Репетитор</button>
+            <button data-role="STUDENT" aria-pressed="false">Ученик</button>
+            <button data-role="PARENT" aria-pressed="false">Родитель</button>
+          </div>
+          <div class="tips" aria-live="polite">
+            <p>Откройте календарь и добавьте урок. В настройках можно изменить тариф, посмотреть статистику и выбрать тему оформления.</p>
+            <p hidden>Выберите свободное время в календаре, запишитесь на урок и напишите преподавателю в чат. Пригласить родителя можно в профиле.</p>
+            <p hidden>Проверьте, сколько занятий осталось, откройте отчёт преподавателя и посмотрите, какие темы уже освоила Алиса.</p>
+          </div>
+          <div class="demo-actions">
+            <button class="btn dark" id="expand-app"><svg><use href="#expand"/></svg>Развернуть</button>
+            <button class="btn reset" id="reset-app"><svg><use href="#reset"/></svg>Сбросить</button>
+          </div>
+          <small>Данные учебные. Изменения видны только вам.</small>
+        </div>
+        <div class="playground">
+          <div class="orbit"><i></i><i></i></div>
+          <div class="phone">
+            <div class="phone-top"><b>9:41</b><span></span><svg viewBox="0 0 64 16"><use href="#signal"/></svg></div>
+            <iframe title="Мои занятия — интерактивное демо" loading="lazy" src="/demo/" allow="camera 'none'; microphone 'none'; geolocation 'none'"></iframe>
+            <div class="phone-bottom"></div>
+          </div>
+          <button class="btn close" id="collapse" aria-label="Свернуть демо"><svg><use href="#close"/></svg></button>
+        </div>
+      </div>
+    </section>
+    <section id="install" class="install">
+      <div class="wrap install-row">
+        <div class="install-art" aria-hidden="true">
+          <div class="halo"></div>
+          <div class="app-tile"><img src="/mascot/owl-wave.webp" loading="lazy" alt=""></div>
+          <img class="download-object" src="/assets/install.webp" loading="lazy" alt="">
+          <svg class="star" viewBox="0 0 50 50"><path d="M25 0Q26 24 50 25Q26 26 25 50Q24 26 0 25Q24 24 25 0" fill="white"/></svg>
+        </div>
+        <div class="install-copy">
+          <div class="eyebrow">Установка</div>
+          <h2>Занятия на<br><em>главном экране</em></h2>
+          <p>Добавьте веб-приложение на телефон как PWA или установите APK на Android.</p>
+          <div class="switch" role="group" aria-label="Способ установки">
+            <button aria-pressed="true">iPhone</button><button aria-pressed="false">Android</button><button aria-pressed="false">APK</button>
+          </div>
+          <div class="instructions" aria-live="polite">
+            <div><p>Откройте приложение в Safari. В меню «Поделиться» выберите «На экран Домой» и нажмите «Добавить».</p>
+              <a class="btn primary" href="https://repetitor.vixio.online/" target="_blank" rel="noopener">Открыть приложение <svg><use href="#up-right"/></svg></a>
+            </div>
+            <div hidden><p>Откройте приложение в Chrome. В меню браузера выберите «Установить приложение» или «Добавить на главный экран».</p>
+              <a class="btn primary" href="https://repetitor.vixio.online/" target="_blank" rel="noopener">Открыть приложение <svg><use href="#up-right"/></svg></a>
+            </div>
+            <div hidden><p>Скачайте файл на Android, откройте его в «Загрузках» и подтвердите установку. Это APK приложения «Мои занятия».</p>
+              <a class="btn primary" href="/downloads/moi-zanyatiya.apk" download>Скачать APK · 3,7 МБ <svg><use href="#down"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="own" class="ownership">
+      <div class="wrap own-panel">
+        <div class="own-copy">
+          <div class="eyebrow">Что вы покупаете</div>
+          <h2>Ваша копия.<br>Ваши правила.</h2>
+          <p>Установим вашу копию приложения на отдельный виртуальный сервер (VPS). Там же разместим базу данных с учениками, материалами и оплатами.</p>
+          <p>Задайте название, предметы и тарифы в кабинете. Дизайн и функции своей копии можно доработать под вашу методику.</p>
+          <a class="btn light" data-contact href="#demo">Попробовать демо <svg><use href="#arrow"/></svg></a>
+        </div>
+        <div class="server-art" aria-hidden="true">
+          <div class="orbit"></div><img src="/assets/server.webp" alt="" loading="lazy">
+        </div>
+      </div>
+    </section>
+    <section id="faq" class="faq">
+      <div class="wrap questions">
+        <div>
+          <h2>Частые <br><em>вопросы</em></h2>
+          <img class="reading" src="/mascot/owl-study.webp" width="210" height="210" alt="" loading="lazy">
+        </div>
+        <div class="answers">
+          <details><summary>Чем покупка отличается от подписки?</summary><p>Вы покупаете отдельную копию приложения. У неё свой сервер и своя база данных. Расходы на аренду VPS и дальнейшие доработки стоит обсудить при заказе.</p></details>
+          <details><summary>Как ученики и родители получают доступ?</summary><p>Репетитор отправляет ученику приглашение. После регистрации ученик может пригласить родителя. У родителя будет отдельный вход, доступ к расписанию, отчётам и информации об оплатах.</p></details>
+          <details><summary>Можно ли переносить занятия?</summary><p>Да. Ученик запрашивает перенос, а репетитор подтверждает новое время в расписании. Если свободных окон нет, можно присоединиться к листу ожидания.</p></details>
+          <details><summary>Как отслеживать прогресс ученика?</summary><p>Разбейте предмет на модули и темы. После урока отметьте, что ученик освоил, где остались пробелы и как он справился с домашней работой. К отчёту можно добавить комментарий и следующее задание.</p></details>
+          <details><summary>Можно ли назначать разные цены на уроки?</summary><p>Можно задать цены для занятий на 45, 60 и 90 минут, указать стоимость по предметам и назначить ученику индивидуальную ставку. В кассе видны оплаты и запросы на подтверждение.</p></details>
+          <details><summary>О чём приходят уведомления?</summary><p>В кабинете появляются напоминания о занятиях и домашних заданиях. Для новых сообщений в чате можно включить push-уведомления на поддерживаемом устройстве.</p></details>
+          <details><summary>Нужно ли устанавливать приложение?</summary><p>Всеми кабинетами можно пользоваться в браузере телефона или компьютера. Для быстрого доступа с телефона добавьте значок на главный экран или скачайте APK для Android.</p></details>
+          <details><summary>Что происходит с данными в демо?</summary><p>Учебные записи и сообщения видны только в этом окне. При сбросе демо или перезагрузке страницы они исчезнут. Платежи и отправка уведомлений на устройство в демо отключены.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="#top"><span class="mark"><img src="/mascot/owl-wave.webp" alt=""></span>Мои занятия</a>
+      <a data-contact href="#demo">Попробовать демо <svg><use href="#arrow"/></svg></a>
+      <a href="#top">Наверх <svg><use href="#down"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,29 @@
+html {
+ --font-sans-aeonik: 'Inter Variable', sans-serif;
+ --font-display-lateral: 'Unbounded Variable', sans-serif;
+ scrollbar-width: none;
+}
+html::-webkit-scrollbar { display: none }
+header .font-editorial {font-size: 15px}
+nav[aria-label="Основная навигация"] {padding-inline:6px;padding-bottom:12px}
+nav[aria-label] button {padding-inline:0}
+nav button span.truncate {letter-spacing:-.02em;font-size:clamp(8px,2.77vw,9.5px)}
+h1.animate-atelier-marquee {animation:none!important;white-space:normal;overflow-wrap:anywhere;line-height:1.26}
+h1.animate-atelier-marquee span[aria-hidden] {display:none}
+h1.animate-atelier-marquee span {padding-right:0}
+section[aria-label="Сводка активности репетитора"] .truncate {white-space:normal;line-height:1.3}
+@media (width < 340px) {
+ header>div {padding-inline:4px!important}
+ header .font-editorial {font-size:12px!important}
+ main {padding-inline:10px!important}
+}
+@media (width < 290px) {
+ header .font-editorial {font-size:10px!important}
+ nav[aria-label] button .truncate {font-size:7.6px}
+}
+@media (width < 380px) {
+ header .font-editorial {font-size: 13px}
+}
+@media (prefers-reduced-motion: reduce) {
+ *, *::before, *::after {animation-duration: 1ms !important;transition-duration:1ms !important}
+}
